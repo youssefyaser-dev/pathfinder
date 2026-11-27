@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pathfinder</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><span class="mark"><i></i><i></i><i></i></span>Pathfinder</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main>
+<aside class="panel">
+<h2>Algorithm</h2><div id="algos" class="seg"></div>
+<h2>Options</h2>
+<label class="row"><input type="checkbox" id="diag"> Diagonal moves</label>
+<label class="row"><input type="checkbox" id="wt" checked> Respect terrain cost</label>
+<label class="row">Heuristic <select id="heur"><option>manhattan</option><option>euclid</option><option>octile</option></select></label>
+<label class="row">Speed <input type="range" id="speed" min="1" max="60" value="30"></label>
+<h2>Brush</h2><div id="brush" class="seg"><button data-b="wall" class="on">Wall</button><button data-b="mud">Mud</button><button data-b="erase">Erase</button></div>
+<h2>Board</h2><div class="btns"><button id="run" class="primary">Run</button><button id="maze">Maze</button><button id="rand">Scatter</button><button id="clear">Clear</button></div>
+<div class="stats"><div><b id="sV">0</b><span>visited</span></div><div><b id="sP">0</b><span>path cells</span></div><div><b id="sC">0</b><span>path cost</span></div></div>
+<p class="hint">Drag the green and rose markers to move them. Draw on the board with the brush.</p>
+</aside>
+<section class="stage"><canvas id="board"></canvas></section>
+</main>
+<script type="module" src="app.js"></script></body></html>
